@@ -1,0 +1,18 @@
+# Local experiment artifacts
+data/
+results/
+outputs/
+*.zip
+
+# Paper/manuscript files are intentionally not part of the anonymous code release.
+*.pdf
+
+# Python/cache artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS/editor metadata
+.DS_Store
